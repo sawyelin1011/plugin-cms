@@ -1,7 +1,7 @@
 {
   "id": "cms-core",
   "name": "CMS Core",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Content Management System with collections, pages, and dynamic rendering",
   "author": {
     "name": "GSM Flow Team",
