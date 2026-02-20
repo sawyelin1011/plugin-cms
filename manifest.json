@@ -1,0 +1,41 @@
+{
+  "id": "cms-core",
+  "name": "CMS Core",
+  "version": "1.0.0",
+  "description": "Content Management System with collections, pages, and dynamic rendering",
+  "author": {
+    "name": "GSM Flow Team",
+    "email": "support@gsmflow.com",
+    "url": "https://gsmflow.com"
+  },
+  "license": "MIT",
+  "sdkVersion": "^1.0.0",
+  "entry": "https://raw.githubusercontent.com/sawyelin1011/plugin-cms/main/dist/index.js",
+  "extensionPoints": [
+    "cms.block",
+    "cms.shortcode",
+    "cms.variable",
+    "admin.sidebar.item"
+  ],
+  "permissions": ["db.read", "db.write"],
+  "sidebar": {
+    "title": "Content",
+    "items": [
+      {
+        "label": "Pages",
+        "href": "/admin/cms/pages"
+      },
+      {
+        "label": "Collections",
+        "href": "/admin/cms/collections"
+      },
+      {
+        "label": "Media",
+        "href": "/admin/cms/media"
+      }
+    ]
+  },
+  "signature": "SIGNATURE_PLACEHOLDER",
+  "signedBy": "gsmflow-public-key",
+  "signedAt": "2026-02-20T00:00:00Z"
+}
